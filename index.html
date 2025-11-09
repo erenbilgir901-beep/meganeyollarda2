@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Araba Oyunu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="menu">
+    <h1>Araba Oyunu</h1>
+    <div class="car-selector">
+      <label>Araba Seç:</label>
+      <select id="carSelect">
+        <option value="araba1.png">Araba 1</option>
+        <option value="araba2.png">Araba 2</option>
+      </select>
+    </div>
+    <div class="controls">
+      <p><strong>Kontroller:</strong></p>
+      <p>W / ↑ : İleri (Hızlan)</p>
+      <p>S / ↓ : Geri (Yavaşla)</p>
+      <p>A / ← : Sol şerit</p>
+      <p>D / → : Sağ şerit</p>
+      <p>P veya Boşluk : Duraklat</p>
+      <p>Esc : Menüye Dön</p>
+    </div>
+    <button id="startBtn">OYUNA BAŞLA</button>
+  </div>
+
+  <canvas id="gameCanvas"></canvas>
+
+  <div id="gameUI">
+    <div class="ui-right">
+      <button id="pauseBtn">⏸️ Duraklat</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

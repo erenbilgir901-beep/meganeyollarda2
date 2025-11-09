@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0a0a0a;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+  height: 100vh;
+}
+
+#menu {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 100;
+  background: rgba(0,0,0,0.95);
+  padding: 40px;
+  border-radius: 15px;
+  border: 2px solid #fff;
+}
+
+#menu h1 {
+  font-size: 3em;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+.car-selector {
+  margin: 30px 0;
+}
+
+.car-selector label {
+  font-size: 1.4em;
+  margin-right: 10px;
+}
+
+#carSelect {
+  padding: 12px 20px;
+  font-size: 1.2em;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+}
+
+#startBtn {
+  padding: 18px 40px;
+  font-size: 1.6em;
+  background: #333;
+  border: 2px solid #666;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  margin: 25px 0;
+  transition: background 0.3s;
+}
+
+#startBtn:hover {
+  background: #555;
+}
+
+.controls {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+  border: 1px solid #444;
+}
+
+.controls p {
+  font-size: 1.1em;
+  margin: 8px 0;
+}
+
+#gameCanvas {
+  display: none;
+  width: 100vw;
+  height: 100vh;
+  max-width: 1920px;
+  max-height: 1080px;
+  margin: 0 auto;
+  background: #000;
+  border: 2px solid #333;
+}
+
+#gameUI {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 50;
+  pointer-events: none;
+}
+
+.ui-right {
+  pointer-events: all;
+}
+
+#pauseBtn {
+  padding: 12px 25px;
+  font-size: 1.1em;
+  background: #444;
+  border: 2px solid #666;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#pauseBtn:hover {
+  background: #555;
+}
+
+.paused {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0,0,0,0.95);
+  padding: 40px;
+  border-radius: 15px;
+  border: 2px solid #666;
+  text-align: center;
+  z-index: 200;
+  font-size: 1.8em;
+}
+
+@media (max-width: 768px) {
+  #menu h1 { font-size: 2.2em; }
+  #menu { padding: 25px; }
+}
